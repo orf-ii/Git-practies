@@ -1,4 +1,4 @@
 def greet(name):
-    print(f"Welcome, {name}!")
+    print(f"Hello, {name}!")
 
 greet("Student")
